@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇳🇿 NZ 01 - xiaohe
+- name: 🇧🇿 BZ 01 - xiaohe
   type: vless
-  server: 202.37.33.80
+  server: 45.135.235.255
   port: 443
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  uuid: 0b7337bf-dcff-432b-9ec6-b4fb6d22fc92
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: freeceshi6.frii.site
+  servername: worker3.fivon81984.workers.dev
   network: ws
   ws-opts:
-    path: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
+    path: /
     headers:
-      Host: freeceshi6.frii.site
+      Host: worker3.fivon81984.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇳🇿 NZ 01 - xiaohe
+  - 🇧🇿 BZ 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇿 NZ 01 - xiaohe
+  - 🇧🇿 BZ 01 - xiaohe
 rules:
 - MATCH,PROXIES
