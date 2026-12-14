@@ -20,18 +20,32 @@ proxies:
       Host: ridge79.nookandladle.xyz
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   type: vless
-  server: journal14.pocketfern.top
+  server: ridge79.nookandladle.xyz
   port: 443
-  uuid: 7f7246a7-10f6-443e-8d2b-91a84403d257
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: journal14.pocketfern.top
+  servername: ridge79.nookandladle.xyz
   network: ws
   ws-opts:
-    path: /api/editions/j14-de
+    path: /api/ridge/r79-nl
     headers:
-      Host: journal14.pocketfern.top
+      Host: ridge79.nookandladle.xyz
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  type: vless
+  server: 46.243.234.230
+  port: 2053
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: burstwe.net
+  network: ws
+  ws-opts:
+    path: /api/v2/events?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: burstwe.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -39,6 +53,7 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -46,5 +61,6 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
 rules:
 - MATCH,PROXIES
